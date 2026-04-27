@@ -1,0 +1,38 @@
+<h1 class="display-4">New User</h1>
+
+<div style="margin-bottom: 1rem;">
+  <a href="<%= users_path %>">Back</a>
+</div>
+
+<form action="<%= users_path %>" method="post" style="max-width: 480px;">
+  <input type="hidden" name="authenticity_token" value="<%= form_authenticity_token %>">
+
+  <div class="mb-3">
+    <label class="form-label">First Name</label>
+    <input type="text" class="form-control" name="user[first_name]">
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Last Name</label>
+    <input type="text" class="form-control" name="user[last_name]">
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Age</label>
+    <input type="number" class="form-control" name="user[age]">
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Weight</label>
+    <input type="number" class="form-control" step="0.1" name="user[weight]">
+  </div>
+
+  <div class="mb-3">
+    <div class="form-check">
+      <input type="checkbox" class="form-check-input" name="user[smoker]" value="1" id="user_smoker">
+      <label class="form-check-label" for="user_smoker">Smoker</label>
+    </div>
+  </div>
+
+  <button type="submit" class="btn btn-primary">Create User</button>
+</form>

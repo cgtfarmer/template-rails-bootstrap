@@ -36,7 +36,7 @@ RUN bundle install
 
 COPY . ./
 
-# RUN yarn build
+RUN yarn install && yarn build
 
 # Entrypoint prepares the database.
 ENTRYPOINT ["/rails/bin/docker-entrypoint"]

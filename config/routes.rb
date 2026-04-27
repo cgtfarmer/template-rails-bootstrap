@@ -11,4 +11,10 @@ Rails.application.routes.draw do
 
   # Defines the root path route ("/")
   # root "posts#index"
+
+  resources :users
+  # resources :users, only: :index
+  # resources :users, only: %i[index show]
+
+  root to: "home#index"
 end
